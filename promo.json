@@ -1,23 +1,6 @@
 {
  "courses": [
   {
-   "id": "jak-pracovat-s-polarizaci-spolecnosti-praha-2",
-   "title": "Jak pracovat s polarizací společnosti",
-   "sub": "den v Praze",
-   "date": "2026-12-03",
-   "time": "09:30",
-   "level": "Pokročilý",
-   "format": "Jednodenní",
-   "desc": "Naučme se pracovat s tématy, která stále více polarizují společnost.",
-   "url": "https://nenasilnakomunikace.org/kurz/jak-pracovat-s-polarizaci-spolecnosti-praha-2/",
-   "skills": [
-    3,
-    6,
-    12,
-    20
-   ]
-  },
-  {
    "id": "usmirovani-a-pece-o-rany",
    "title": "Usmiřování a péče o rány",
    "sub": "den v Brně",
@@ -360,18 +343,6 @@
    ]
   },
   {
-   "id": "3738",
-   "title": "Introduction to Nonviolent Communication",
-   "sub": "weekend in Prague",
-   "date": "2027-04-17",
-   "time": "09:00",
-   "level": "Začátečník",
-   "format": "Víkend",
-   "desc": "The opportunity to explore the foundations of Nonviolent Communication (NVC), both theoretically and practically – an approach that is becoming…",
-   "url": "https://nenasilnakomunikace.org/kurz/3738/",
-   "skills": []
-  },
-  {
    "id": "uvod-do-nenasilne-komunikace-vikend-v-praze-27",
    "title": "Úvod do nenásilné komunikace",
    "sub": "víkend v Praze",
@@ -386,6 +357,18 @@
     6,
     12
    ]
+  },
+  {
+   "id": "3738",
+   "title": "Introduction to Nonviolent Communication",
+   "sub": "weekend in Prague",
+   "date": "2027-04-17",
+   "time": "09:00",
+   "level": "Začátečník",
+   "format": "Víkend",
+   "desc": "The opportunity to explore the foundations of Nonviolent Communication (NVC), both theoretically and practically – an approach that is becoming…",
+   "url": "https://nenasilnakomunikace.org/kurz/3738/",
+   "skills": []
   },
   {
    "id": "jak-pracovat-s-pretizenim-a-znovu-najit-energii-den-v-praze",
@@ -644,6 +627,14 @@
  ],
  "podcast": [
   {
+   "id": "ep-110",
+   "num": "110",
+   "title": "Jak říkat ne a nebýt přitom jen lajfkouč, co si nastavuje hranice",
+   "date": "2026-12-03",
+   "minutes": "62",
+   "url": "https://podcasters.spotify.com/pod/show/petr-holk0/episodes/110-Jak-kat-ne-a-nebt-pitom-jen-lajfkou--co-si-nastavuje-hranice-e3t2ei0"
+  },
+  {
    "id": "ep-109",
    "num": "109",
    "title": "Weaponizing therapy speech: když terapeutický jazyk rozděluje",
@@ -658,14 +649,6 @@
    "date": "2026-10-29",
    "minutes": "62",
    "url": "https://podcasters.spotify.com/pod/show/petr-holk0/episodes/108-Saa-Dobrovoln-Respekt-ve-kole-nen-luxus--ale-laka--kterou-m-peskoit-kad-kola-e3r6632"
-  },
-  {
-   "id": "ep-107",
-   "num": "107",
-   "title": "Ian Peatey: Anger That Serves Life",
-   "date": "2026-10-15",
-   "minutes": "31",
-   "url": "https://podcasters.spotify.com/pod/show/petr-holk0/episodes/107-Ian-Peatey-Anger-That-Serves-Life-e3qf1vf"
   }
  ]
 }
