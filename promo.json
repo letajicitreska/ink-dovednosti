@@ -1,22 +1,6 @@
 {
  "courses": [
   {
-   "id": "uvod-do-nenasilne-komunikace-vikend-v-brne-34",
-   "title": "Úvod do nenásilné komunikace",
-   "sub": "víkend v Brně",
-   "date": "2026-12-12",
-   "time": "10:00",
-   "level": "Začátečník",
-   "format": "Víkend",
-   "desc": "Dopřejte si intenzivní víkendový vstup do světa nenásilné komunikace a vybudujte si pevné základy, které můžete dále rozvíjet.",
-   "url": "https://nenasilnakomunikace.org/kurz/uvod-do-nenasilne-komunikace-vikend-v-brne-34/",
-   "skills": [
-    3,
-    6,
-    12
-   ]
-  },
-  {
    "id": "4-kroky-k-sobe-nenasilna-komunikace-prozitkem-praha",
    "title": "4 kroky k sobě: Nenásilná komunikace prožitkem",
    "sub": "den v Praze",
@@ -433,22 +417,6 @@
    ]
   },
   {
-   "id": "od-studu-k-napojeni-den-v-praze",
-   "title": "Od studu k napojení",
-   "sub": "den v Praze",
-   "date": "2027-05-08",
-   "time": "09:00",
-   "level": "Pokročilý",
-   "format": "Jednodenní",
-   "desc": "Stud není oblíbená emoce.",
-   "url": "https://nenasilnakomunikace.org/kurz/od-studu-k-napojeni-den-v-praze/",
-   "skills": [
-    4,
-    19,
-    5
-   ]
-  },
-  {
    "id": "uvod-do-nenasilne-komunikace-vikend-v-olomouci-3",
    "title": "Úvod do nenásilné komunikace",
    "sub": "víkend v Olomouci",
@@ -462,6 +430,22 @@
     3,
     6,
     12
+   ]
+  },
+  {
+   "id": "od-studu-k-napojeni-den-v-praze",
+   "title": "Od studu k napojení",
+   "sub": "den v Praze",
+   "date": "2027-05-08",
+   "time": "09:00",
+   "level": "Pokročilý",
+   "format": "Jednodenní",
+   "desc": "Stud není oblíbená emoce.",
+   "url": "https://nenasilnakomunikace.org/kurz/od-studu-k-napojeni-den-v-praze/",
+   "skills": [
+    4,
+    19,
+    5
    ]
   },
   {
