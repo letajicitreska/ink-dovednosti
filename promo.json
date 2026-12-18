@@ -595,6 +595,14 @@
  ],
  "podcast": [
   {
+   "id": "ep-111",
+   "num": "111",
+   "title": "Index nenásilí českých pohádek: živě z galerie PLATO v Ostravě",
+   "date": "2026-12-17",
+   "minutes": "74",
+   "url": "https://podcasters.spotify.com/pod/show/petr-holk0/episodes/111-Index-nensil-eskch-pohdek-iv-z-galerie-PLATO-v-Ostrav-e3uf10h"
+  },
+  {
    "id": "ep-110",
    "num": "110",
    "title": "Jak říkat ne a nebýt přitom jen lajfkouč, co si nastavuje hranice",
@@ -609,14 +617,6 @@
    "date": "2026-11-19",
    "minutes": "56",
    "url": "https://podcasters.spotify.com/pod/show/petr-holk0/episodes/109-Weaponizing-therapy-speech-kdy-terapeutick-jazyk-rozdluje-e3sm12p"
-  },
-  {
-   "id": "ep-108",
-   "num": "108",
-   "title": "Saša Dobrovolná: Respekt ve škole není luxus, ale laťka, kterou má přeskočit každá škola",
-   "date": "2026-10-29",
-   "minutes": "62",
-   "url": "https://podcasters.spotify.com/pod/show/petr-holk0/episodes/108-Saa-Dobrovoln-Respekt-ve-kole-nen-luxus--ale-laka--kterou-m-peskoit-kad-kola-e3r6632"
   }
  ]
 }
